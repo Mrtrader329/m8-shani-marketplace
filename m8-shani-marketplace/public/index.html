@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b24"><meta name="description" content="M8 Shani — Yalla Ludo diamonds, coins, ID listings and community marketplace.">
+  <title>M8 SHANI — Marketplace & Community</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement"><span class="pulse"></span> M8 SHANI COMMUNITY <span class="announce-sep">•</span> Deals, listings & trusted sellers</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="M8 Shani home"><span class="brand-mark">M8</span><span><b>M8 SHANI</b><small>MARKETPLACE</small></span></a>
+    <nav class="desktop-nav"><a class="active" href="#home">Home</a><a href="#marketplace">Marketplace</a><a href="#categories">Categories</a><a href="#community">Community</a></nav>
+    <div class="header-actions"><button class="icon-btn" id="searchToggle" aria-label="Search">⌕</button><button class="btn btn-outline" id="loginBtn">Log in</button><button class="btn btn-primary" id="sellBtn">＋ Sell with us</button><button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button></div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy"><div class="eyebrow"><span class="eyebrow-dot"></span> YOUR COMMUNITY. YOUR MARKETPLACE.</div>
+        <h1>Good deals.<br><em>Great community.</em></h1>
+        <p>Discover Yalla Ludo diamonds, coins, game IDs and community offers — all in one place.</p>
+        <div class="hero-actions"><a class="btn btn-primary btn-large" href="#marketplace">Explore marketplace <span>↗</span></a><button class="btn btn-glass btn-large" id="heroSell">Become a seller</button></div>
+        <div class="hero-proof"><div class="avatar-stack"><i> M </i><i> S </i><i> ✦ </i></div><span>Built for the M8 Shani community</span><span class="proof-star">★★★★★</span></div>
+      </div>
+      <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="hero-glow"></div><div class="hero-diamond">💎</div><div class="float-card float-top"><span class="float-icon">⚡</span><span><b>Fresh deals</b><small>New offers added</small></span><span class="live-dot"></span></div><div class="float-card float-bottom"><span class="float-icon coin">🪙</span><span><b>Community picks</b><small>Find your next deal</small></span><span class="mini-arrow">↗</span></div><div class="hero-stamp">M8<br><small>TRUSTED<br>COMMUNITY</small></div></div>
+    </section>
+    <section class="trust-strip"><div><b>✦</b> Curated community listings</div><div><b>◈</b> Seller approval system</div><div><b>↗</b> Easy WhatsApp ordering</div><div><b>◎</b> Admin-managed delivery</div></section>
+
+    <section class="section categories-section" id="categories"><div class="section-heading"><div><div class="eyebrow">FIND YOUR NEXT DEAL</div><h2>Explore <em>categories</em></h2></div><a class="text-link" href="#marketplace">View all listings ↗</a></div>
+      <div class="category-grid">
+        <button class="category-card cat-diamond" data-category="Diamonds"><span class="cat-icon">💎</span><span><b>Diamond deals</b><small>Packages & top-ups</small></span><i>↗</i></button>
+        <button class="category-card cat-coins" data-category="Coins"><span class="cat-icon">🪙</span><span><b>Coin deals</b><small>Coins & special offers</small></span><i>↗</i></button>
+        <button class="category-card cat-ids" data-category="Game IDs"><span class="cat-icon">🎮</span><span><b>Buy & sell IDs</b><small>Game account listings</small></span><i>↗</i></button>
+        <button class="category-card cat-goods" data-category="Products"><span class="cat-icon">🛍️</span><span><b>Other products</b><small>Community marketplace</small></span><i>↗</i></button>
+      </div>
+    </section>
+
+    <section class="section marketplace-section" id="marketplace"><div class="section-heading"><div><div class="eyebrow">THE COMMUNITY MARKET</div><h2>Explore <em>the marketplace</em></h2><p class="section-sub">Browse available listings from M8 Shani and approved community sellers.</p></div><div class="market-controls"><label class="search-box"><span>⌕</span><input id="productSearch" type="search" placeholder="Search deals, products..."></label></div></div>
+      <div class="filter-row" id="filterRow"><button class="filter-chip selected" data-filter="All">All listings</button><button class="filter-chip" data-filter="Diamonds">💎 Diamonds</button><button class="filter-chip" data-filter="Coins">🪙 Coins</button><button class="filter-chip" data-filter="Game IDs">🎮 Game IDs</button><button class="filter-chip" data-filter="Products">🛍️ Products</button></div>
+      <div class="product-grid" id="productGrid"><div class="loading-card">Loading marketplace…</div></div>
+      <div class="empty-state hidden" id="emptyState"><div>⌕</div><h3>No listings found</h3><p>Try another search or category.</p></div>
+    </section>
+
+    <section class="seller-banner"><div class="seller-banner-orb">✦</div><div><div class="eyebrow">GROW WITH THE COMMUNITY</div><h2>Have something to <em>sell?</em></h2><p>Join M8 Shani as a seller. Submit your listings and our admin team will review them before they go live.</p></div><button class="btn btn-light btn-large" id="bannerSell">Apply to become a seller <span>↗</span></button></section>
+
+    <section class="section community-section" id="community"><div class="section-heading"><div><div class="eyebrow">MORE THAN A MARKET</div><h2>Community <em>updates</em></h2><p class="section-sub">News, announcements and useful updates from M8 Shani.</p></div><button class="btn btn-outline" id="postLoginBtn">Share an update</button></div><div class="post-grid" id="postGrid"><article class="post-card post-feature"><div class="post-art">🌻</div><div class="post-content"><span class="post-tag">WELCOME</span><h3>Welcome to the M8 Shani community</h3><p>Discover deals, browse listings and connect with our community.</p><small>Official community update</small></div></article><article class="post-card"><div class="post-art post-art-two">💎</div><div class="post-content"><span class="post-tag">DEALS</span><h3>Explore diamond and coin offers</h3><p>Browse available offers and contact us through WhatsApp.</p><small>M8 Shani team</small></div></article></div></section>
+
+    <section class="contact-band"><div><div class="eyebrow">NEED A HAND?</div><h2>Let's talk on <em>WhatsApp.</em></h2><p>Questions about a listing? Our team is happy to help.</p></div><a class="btn btn-whatsapp btn-large" id="contactWhatsApp" href="https://wa.me/923299937680" target="_blank" rel="noopener">◉ Chat with M8 Shani <span>↗</span></a></section>
+  </main>
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">M8</span><span><b>M8 SHANI</b><small>MARKETPLACE</small></span></a><p>Yalla Ludo community • Deals • Buy & sell</p><div class="footer-links"><a href="#marketplace">Marketplace</a><a href="#community">Community</a><a href="https://wa.me/923299937680" target="_blank" rel="noopener">Contact</a></div><small>© <span id="year"></span> M8 SHANI. All rights reserved.</small></footer>
+
+  <nav class="mobile-bottom"><a href="#home">⌂<small>Home</small></a><a href="#marketplace">⌕<small>Explore</small></a><button id="mobileSell">＋<small>Sell</small></button><a href="#community">▤<small>Updates</small></a><button id="mobileAccount">♙<small>Account</small></button></nav>
+
+  <!-- Auth / seller / product dialogs -->
+  <div class="modal-backdrop hidden" id="modalBackdrop"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Close">×</button><div id="modalContent"></div></section></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script type="module" src="app.js"></script>
+</body></html>
